@@ -1,0 +1,13 @@
+cabal-version: 3.0
+name:          th-orphans-cross
+version:       0.1.0.0
+build-type:    Simple
+
+library
+  exposed-modules: Lib
+  build-depends:
+    , base        >=4.14 && <5
+    , th-orphans  ==0.13.17
+    , template-haskell
+  hs-source-dirs: src
+  default-language: Haskell2010

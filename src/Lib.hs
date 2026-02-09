@@ -1,3 +1,3 @@
 module Lib where
 
-import Language.Haskell.TH.Instances ()
+import Data.Graph.Inductive.Graph ()

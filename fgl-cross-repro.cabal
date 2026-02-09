@@ -1,13 +1,12 @@
 cabal-version: 3.0
-name:          th-orphans-cross
+name:          fgl-cross-repro
 version:       0.1.0.0
 build-type:    Simple
 
 library
   exposed-modules: Lib
   build-depends:
-    , base        >=4.14 && <5
-    , th-orphans  ==0.13.17
-    , template-haskell
+    , base  >=4.14 && <5
+    , fgl   >=5.8  && <5.9
   hs-source-dirs: src
   default-language: Haskell2010
